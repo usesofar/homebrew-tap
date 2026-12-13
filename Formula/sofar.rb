@@ -15,8 +15,8 @@
 class Sofar < Formula
   desc "Event-sourced initiative memory for coding agents"
   homepage "https://sofar.sh"
-  url "https://registry.npmjs.org/sofar.sh/-/sofar.sh-0.41.0.tgz"
-  sha256 "6552ecc3bfbc99a9f03dab58723bfb78f528cb3b4a8efd6a6041a5a3a2b4517b"
+  url "https://registry.npmjs.org/sofar.sh/-/sofar.sh-0.42.0.tgz"
+  sha256 "a686948708715110018e026816b906ad778536058eb9f4d74656b02c54bfe7a5"
   license "MIT"
 
   livecheck do
@@ -32,15 +32,15 @@ class Sofar < Formula
   on_macos do
     on_arm do
       resource "core" do
-        url "https://registry.npmjs.org/@sofar.sh/core-darwin-arm64/-/core-darwin-arm64-0.41.0.tgz"
-        sha256 "57c9ab79d1336ec772b35f36785c3310ed210ec3d770a11f67d1f536f22e1d65"
+        url "https://registry.npmjs.org/@sofar.sh/core-darwin-arm64/-/core-darwin-arm64-0.42.0.tgz"
+        sha256 "b284d5e76249c1c433ec600564f6e8a5bff0abef0f60af4d69defe3c525ec1a6"
       end
     end
 
     on_intel do
       resource "core" do
-        url "https://registry.npmjs.org/@sofar.sh/core-darwin-x64/-/core-darwin-x64-0.41.0.tgz"
-        sha256 "e17b013486e29e761f14ae3ddcbd1084311eef666d69033a67790bdf128526b5"
+        url "https://registry.npmjs.org/@sofar.sh/core-darwin-x64/-/core-darwin-x64-0.42.0.tgz"
+        sha256 "f5546a783b637499e893860174f660292097e000874f18388016012b2610dbc5"
       end
     end
   end
@@ -48,15 +48,15 @@ class Sofar < Formula
   on_linux do
     on_intel do
       resource "core" do
-        url "https://registry.npmjs.org/@sofar.sh/core-linux-x64/-/core-linux-x64-0.41.0.tgz"
-        sha256 "2d20746287dd15f57241536adf2999e0f9445af3c9f027785c83ff05e9603a2f"
+        url "https://registry.npmjs.org/@sofar.sh/core-linux-x64/-/core-linux-x64-0.42.0.tgz"
+        sha256 "e7fda0e45e0b2ffa163da8c43cb4e824000f0092ba2969dc0a56d0ba7755d49b"
       end
     end
 
     on_arm do
       resource "core" do
-        url "https://registry.npmjs.org/@sofar.sh/core-linux-arm64/-/core-linux-arm64-0.41.0.tgz"
-        sha256 "749644b0a4bd192a4d7c74cf3d3c915f51064e07d61a03ad82656f920163439f"
+        url "https://registry.npmjs.org/@sofar.sh/core-linux-arm64/-/core-linux-arm64-0.42.0.tgz"
+        sha256 "0639f89679723f2a008c86bebe6fa305241b052041c75720f1f301110524db8c"
       end
     end
   end
